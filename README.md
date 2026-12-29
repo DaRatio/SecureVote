@@ -5,7 +5,7 @@ custom **Python blockchain** to guarantee:
 
 - **One person, one vote** — cryptographically enforced
 - **Complete voter anonymity** — architectural separation via blind signatures
-- **Public verifiability** — open-source code + transparent blockchain
+- **Public verifiability** — published source code + transparent blockchain
 
 ---
 
@@ -161,4 +161,4 @@ SecureVote/
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+Proprietary, all rights reserved. See [LICENSE](LICENSE).
