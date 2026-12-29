@@ -1,21 +1,32 @@
-MIT License
+Proprietary License - All Rights Reserved
 
-Copyright (c) 2026 DaRatio
+Copyright (c) 2026 DaRatio. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository and everything in it, including source code, scripts,
+configuration, documentation, designs and data (the "Work"), is proprietary
+and confidential to the copyright holder.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No license or other right to the Work is granted, expressly, by implication
+or otherwise. Without prior written permission from the copyright holder, you
+may not use, copy, modify, merge, publish, distribute, sublicense, sell,
+host, reverse engineer or create derivative works from the Work, in whole or
+in part.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Access to the Work, including through a public or shared repository, does not
+grant any of these rights. This does not limit rights that the hosting
+service's terms give its users or that applicable law does not allow to be
+excluded.
+
+Third-party components remain the property of their respective owners and are
+governed by their own licenses. Nothing in this file changes those licenses.
+
+Versions of this repository published before this file was added were released
+under the MIT License. Permissions already granted for those versions are not
+affected. This license applies to this version and later ones.
+
+No trademark rights are granted. All names, logos and marks are reserved by
+their owners.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE WORK OR ITS USE.
